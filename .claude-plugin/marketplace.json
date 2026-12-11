@@ -1,0 +1,16 @@
+{
+  "name": "content-engine",
+  "owner": {
+    "name": "ridhaysf",
+    "url": "https://github.com/ridhaysf"
+  },
+  "description": "Content engine for Arabic creators — onboarding, news dashboard, carousel builder with covers designed from the story itself (phone-readable sizes), Instagram post arabization, one-command Blotato publishing, a product-ad studio agent, and a quality-manager gate.",
+  "plugins": [
+    {
+      "name": "content-engine",
+      "source": "./",
+      "description": "Content engine for Arabic creators — onboarding, news dashboard, carousel builder with covers designed from the story itself (phone-readable sizes), Instagram post arabization, one-command Blotato publishing, a product-ad studio agent, and a quality-manager gate.",
+      "version": "5.0.1"
+    }
+  ]
+}
